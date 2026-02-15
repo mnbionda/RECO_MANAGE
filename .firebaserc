@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "learn-reco"
+  },
+  "targets": {
+    "learn-reco": {
+      "hosting": {
+        "admin": [
+          "manage-reco"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
